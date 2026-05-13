@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "TravelEarn",
+    "slug": "travel-earn",
+    "version": "1.0.0",
+    "newArchEnabled": true,
+    "orientation": "portrait",
+    "icon": "./src/assets/hero.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./src/assets/hero.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020617"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/hero.png",
+        "backgroundColor": "#020617"
+      }
+    }
+  }
+}
